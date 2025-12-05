@@ -1,0 +1,37 @@
+=== BÁO CÁO TẤN CÔNG: Median ===
+Thời gian: 2025-12-05 15:48:44
+Tham số tấn công: 5
+Tổng số ảnh: 11
+Tổng thời gian: 11.54 giây
+Thời gian trung bình mỗi ảnh: 1.05 giây
+
+=== THỐNG KÊ TỔNG HỢP ===
+SSIM trung bình sau tấn công: 0.8007
+SSIM tối thiểu sau tấn công: 0.7106
+SSIM tối đa sau tấn công: 0.8945
+
+NC trung bình sau tấn công: 0.7391
+NC tối thiểu sau tấn công: 0.5842
+NC tối đa sau tấn công: 0.8699
+
+NC degradation trung bình: 0.2609
+NC degradation tối thiểu: 0.1301
+NC degradation tối đa: 0.4158
+
+=== NC TRUNG BÌNH SAU KHI TẤN CÔNG ===
+NC trung bình: 0.7391
+
+=== CHI TIẾT TỪNG ẢNH ===
+Tên ảnh              SSIM     NC       NC Degradation 
+------------------------------------------------------------
+airplane.bmp         0.8810   0.8292   0.1708         
+athens.bmp           0.7486   0.5842   0.4158         
+butfly.bmp           0.7713   0.7143   0.2857         
+house.bmp            0.7984   0.7527   0.2473         
+lenna.bmp            0.7837   0.6813   0.3187         
+manhatan.bmp         0.7106   0.6609   0.3391         
+milkdrop.bmp         0.8945   0.8699   0.1301         
+pepper.bmp           0.8008   0.7297   0.2703         
+safari.bmp           0.8585   0.7659   0.2341         
+sailboat.bmp         0.7313   0.7344   0.2656         
+tiffany.bmp          0.8287   0.8073   0.1927         
